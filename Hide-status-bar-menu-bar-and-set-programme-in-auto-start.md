@@ -20,7 +20,7 @@ Finally you need to add this line to the autostart script:
 `@unclutter -idle 0`
 Press ctrl+X and then hit Y to save your changes.
 
-sudo sed -i -- "s/#xserver-command=X/xserver-command=X -nocursor/" /etc/lightdm/lightdm.conf
+`sudo sed -i -- "s/#xserver-command=X/xserver-command=X -nocursor/" /etc/lightdm/lightdm.conf`
 4. Reboot
 Finally, reboot your Pi using:
 `sudo reboot`
